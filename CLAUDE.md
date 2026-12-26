@@ -9,9 +9,10 @@ too -- not only a patch or a copy somewhere else:
   only the ones that changed to their releases with `tools/volrelease.sh NAME`
   (see README, "Volumes and disk images"). Keep the history small: no zip,
   disk image or other large binary file goes into a commit.
-* UCSD-Pascal-Volumes: `main` -- the changed BLK_format disks, the extracted
-  files (`tools/extract_all.py BLK_format .`), the manifest, and a README.txt
-  entry.
+* UCSD-Pascal-Volumes: `main` -- the extracted files (`tools/extract_all.py
+  BLK_format .`), the manifest, and a README.txt entry. Its BLK_format disks
+  are not committed: they are release downloads (`tools/getvolumes.sh` fetches
+  them), and a changed disk is uploaded with `tools/volrelease.sh NAME`.
 * UCSD-Pascal_Windows_Emulator: `main` -- an engine or window change is a new
   version (Version.h, UCSDPascal.rc, README).
 
