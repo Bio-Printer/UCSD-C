@@ -1,0 +1,24 @@
+build/
+__pycache__/
+*.pyc
+ucsdc/include/tclib.obj
+ucsdc/include/tclibz.obj
+tests/*.i
+tests/*.ir
+tests/*.obj
+tests/*.code
+ucsdc/*.i
+ucsdc/*.ir
+ucsdc/*.obj
+examples/*.i
+examples/*.ir
+examples/*.obj
+examples/*.code
+ports/*/*.i
+ports/*/*.ir
+ports/*/*.obj
+# Volumes and disk images are GitHub release downloads, not part of the
+# repository (see README, "Volumes and disk images"): each rebuilt volume is
+# uploaded to its own release with tools/volrelease.sh.
+volumes/*.zip
+Usefull_System_Disk_Images.zip
